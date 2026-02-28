@@ -1,0 +1,80 @@
+/* Full-page centering */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;      /* horizontal center */
+  align-items: center;          /* vertical center */        /* soft clean background */
+  font-family: Arial, sans-serif;
+}
+
+/* Game box */
+.container {
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  padding: 20px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Input box */
+.input {
+  padding: 10px;
+  width: 80%;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Submit button */
+.button {
+  padding: 10px 20px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Reset button */
+.resetButton {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #e63946;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Message text */
+.message {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+/* 🔥 Top-left logo styling */
+.top-logo {
+  position: fixed;
+  top: 10px;
+  left: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.small-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%; /* circle logo */
+}
+
+.site-title {
+  font-size: 25px;
+  font-weight: bold;
+  color: rgb(37, 21, 131);
+  text-shadow: 0 0 3px rgb(227, 200, 200);
+}
